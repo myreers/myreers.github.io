@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://myreers.github.io/myreers/sitemap.txt
